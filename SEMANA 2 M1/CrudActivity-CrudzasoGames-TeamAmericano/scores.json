@@ -1,0 +1,29 @@
+[
+    {
+        "name": "Choklitos",
+        "score": {
+            "time": 120,
+            "lives": -1,
+            "correct": 0,
+            "incorrect": 4
+        }
+    },
+    {
+        "name": "Choklitos",
+        "score": {
+            "time": 60,
+            "lives": 3,
+            "correct": 10,
+            "incorrect": 0
+        }
+    },
+    {
+        "name": "Choklitos",
+        "score": {
+            "time": 180,
+            "lives": 0,
+            "correct": 0,
+            "incorrect": 3
+        }
+    }
+]

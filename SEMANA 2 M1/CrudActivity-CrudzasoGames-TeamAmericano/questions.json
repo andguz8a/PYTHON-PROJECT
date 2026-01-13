@@ -1,0 +1,282 @@
+[
+    {
+        "category": "science",
+        "questions": [
+            {
+                "question": "What is the symbol for SILVER on the periodic table?",
+                "answer": "b",
+                "options": [
+                    "P",
+                    "Ag",
+                    "B",
+                    "As"
+                ]
+            },
+            {
+                "question": "What group of animals do frogs belong to?",
+                "answer": "c",
+                "options": [
+                    "Reptiles",
+                    "Mammals",
+                    "Amphibians",
+                    "Oviparous "
+                ]
+            },
+            {
+                "question": "What is the rarest blood type?",
+                "answer": "a",
+                "options": [
+                    "AB-",
+                    "O+",
+                    "AB+",
+                    "A+"
+                ]
+            },
+            {
+                "question": "How many bones are there in the adult human body?",
+                "answer": "c",
+                "options": [
+                    "216",
+                    "202",
+                    "206",
+                    "230"
+                ]
+            },
+            {
+                "question": "Another new name for water",
+                "answer": "c",
+                "options": [
+                    "Awota",
+                    "Awutu",
+                    "H2OOOO",
+                    "Awoto"
+                ]
+            }
+        ]
+    },
+    {
+        "category": "art",
+        "questions": [
+            {
+                "question": "In which museum is the Mona Lisa?",
+                "answer": "b",
+                "options": [
+                    "Prado Museum",
+                    "Louvre",
+                    "MoMa",
+                    "Uffizi"
+                ]
+            },
+            {
+                "question": "What artistic technique uses pigment diluted in water on wet plaster?",
+                "answer": "b",
+                "options": [
+                    "Oil",
+                    "Fresco",
+                    "Watercolor",
+                    "Temple"
+                ]
+            },
+            {
+                "question": "Which building is an example of the Gothic style?",
+                "answer": "a",
+                "options": [
+                    "Notre Dame Cathedral",
+                    "Roman Colosseum",
+                    "Parthenon",
+                    "Sydney Opera House"
+                ]
+            },
+            {
+                "question": "Which of these sculptures is Egyptian?",
+                "answer": "c",
+                "options": [
+                    "David",
+                    "The Discobolus",
+                    "The Sphinx of Giza",
+                    "Moai"
+                ]
+            }
+        ]
+    },
+    {
+        "category": "music",
+        "questions": [
+            {
+                "question": "Who is known as the “KING OF POP”?",
+                "answer": "b",
+                "options": [
+                    "Elvis Presley",
+                    "Michael Jackson",
+                    "Prince",
+                    "Bruno Mars"
+                ]
+            },
+            {
+                "question": "What is the musical genre that originated in Jamaica?",
+                "answer": "a",
+                "options": [
+                    "Reggae",
+                    "Blues",
+                    "Salsa",
+                    "Jazz"
+                ]
+            },
+            {
+                "question": "Who composed the Ninth Symphony?",
+                "answer": "c",
+                "options": [
+                    "Mozart",
+                    "Bach",
+                    "Beethoven",
+                    "Chopin"
+                ]
+            },
+            {
+                "question": "Which of these instruments belongs to the string family?",
+                "answer": "c",
+                "options": [
+                    "Flute",
+                    "Piano",
+                    "Violin",
+                    "Trumpet"
+                ]
+            }
+        ]
+    },
+    {
+        "category": "geography",
+        "questions": [
+            {
+                "question": "What is the longest river in the world?",
+                "answer": "a",
+                "options": [
+                    "Amazon",
+                    "Nile",
+                    "Africa",
+                    "Oceania"
+                ]
+            },
+            {
+                "question": "On which continent is Mongolia located?",
+                "answer": "b",
+                "options": [
+                    "Europe",
+                    "Asia",
+                    "Africa",
+                    "Oceania"
+                ]
+            },
+            {
+                "question": "What is the capital of Australia?",
+                "answer": "b",
+                "options": [
+                    "Sidney",
+                    "Canberra",
+                    "Melbourne",
+                    "Perth"
+                ]
+            },
+            {
+                "question": "Which of these countries does NOT have access to the sea?",
+                "answer": "a",
+                "options": [
+                    "Bolivia",
+                    "Venezuela",
+                    "Paraguay",
+                    "Mongolia"
+                ]
+            }
+        ]
+    },
+    {
+        "category": "sports",
+        "questions": [
+            {
+                "question": "Which team has won the most World Cups?",
+                "answer": "d",
+                "options": [
+                    "Germany",
+                    "Italy",
+                    "Argentina",
+                    "Brazil"
+                ]
+            },
+            {
+                "question": "How many players are there on the court per team in basketball?",
+                "answer": "b",
+                "options": [
+                    "4",
+                    "5",
+                    "6",
+                    "7"
+                ]
+            },
+            {
+                "question": "Who is the all-time leading scorer in soccer?",
+                "answer": "b",
+                "options": [
+                    "Pelé",
+                    "Cristiano Ronaldo",
+                    "Lionel Messi",
+                    "Ali Daei"
+                ]
+            },
+            {
+                "question": "In which country did the ancient Olympic Games originate?",
+                "answer": "c",
+                "options": [
+                    "Italy",
+                    "Egypt",
+                    "Greece",
+                    "Turkey"
+                ]
+            }
+        ]
+    },
+    {
+        "category": "history",
+        "questions": [
+            {
+                "question": "Who was the first emperor of Rome?",
+                "answer": "b",
+                "options": [
+                    "Julius Caesar",
+                    "Augustus",
+                    "Nero",
+                    "Trajan"
+                ]
+            },
+            {
+                "question": "In which country did the Industrial Revolution begin?",
+                "answer": "d",
+                "options": [
+                    "France",
+                    "Germany",
+                    "United States",
+                    "United Kingdom"
+                ]
+            },
+            {
+                "question": "What triggered World War I?",
+                "answer": "b",
+                "options": [
+                    "The invasion of Poland",
+                    "The assassination of Archduke Franz Ferdinand",
+                    "The sinking of the Lusitania",
+                    "The Balkan crisis"
+                ]
+            },
+            {
+                "question": "Who was the founder of the Mongol Empire?",
+                "answer": "c",
+                "options": [
+                    "Kublai Kan",
+                    "Attila",
+                    "Genghis Khan",
+                    "Tamerlane"
+                ]
+            }
+        ]
+    }
+]
